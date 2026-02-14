@@ -1,0 +1,7 @@
+{
+  "name": "FreshFlow Premium Laundry",
+  "description": "A comprehensive laundry service management application featuring order tracking, wallet management, and service booking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
